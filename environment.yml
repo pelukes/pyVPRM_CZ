@@ -1,0 +1,21 @@
+name: pyvprm
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - esmpy
+  - dask
+  - pygrib
+  - eccodes
+  - esmf
+  - netcdf4
+  - xesmf
+  - python=3.11
+  - hdf4
+  - rioxarray
+  - rasterio
+  - gdal
+  - libgdal-hdf5
+  - libgdal-netcdf
+  - libgdal-hdf4
+prefix: /home/lukesp/miniconda3/envs/pyvprm
